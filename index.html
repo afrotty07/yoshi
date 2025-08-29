@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>激動の時代：大正から昭和へ - るろうに剣心風</title>
+    <!-- るろうに剣心風のフォントとスタイルを適用 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;700&family=Inter:wght@400;700&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 全体のフォントを『るろうに剣心』の雰囲気に合う明朝体に変更 */
+        body {
+            font-family: 'Shippori Mincho B1', 'Inter', serif;
+            background-color: #f7f3e9;
+            /* 和紙のような背景色 */
+        }
+
+        /* ヘッダーは緋村剣心をイメージした深い赤と青のグラデーション */
+        .header {
+            background-color: #9f2a24;
+            background-image: linear-gradient(135deg, #a73c38 0%, #303f5f 100%);
+            border-bottom: 4px solid #6b3f3b;
+        }
+
+        /* セクションタイトルは力強い筆文字風に */
+        .section-title-line {
+            position: relative;
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .section-title-line h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #2b2b2b;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title-line h2::after {
+            content: '';
+            display: block;
+            width: 120px;
+            height: 4px;
+            background-color: #3b5998;
+            margin: 0.5rem auto 0;
+            border-radius: 9999px;
+        }
+
+        /* カードデザインは木製の看板をイメージ */
+        .card {
+            background-color: #ffffff;
+            border: 2px solid #c9c0b1;
+            border-radius: 0.75rem;
+            box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.1);
+            /* 強い影で立体感を出す */
+            transition: all 0.2s ease-in-out;
+        }
+
+        .card:hover {
+            transform: translate(-4px, -4px);
+            /* ホバーで浮かび上がるような動き */
+            box-shadow: 12px 12px 0px rgba(0, 0, 0, 0.15);
+        }
+
+        /* 重要なキーワードのハイライト */
+        .highlight {
+            color: #9f2a24;
+            /* 赤色の強調色 */
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <header class="header text-white shadow-xl py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight leading-tight"
+                style="font-family: 'Shippori Mincho B1', serif;">
+                激動の時代：<br>大正から昭和へ
+            </h1>
+            <p class="text-lg sm:text-xl mt-4 opacity-90 font-light">
+                流浪の時代を生きる者たちの物語
+            </p>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-16">
+        <!-- 政党政治と民主化の動き -->
+        <section class="mb-16">
+            <div class="section-title-line">
+                <h2>政党政治と民主化の動き</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="card p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">桂園時代と大正政変</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        幕末の動乱が終わり、新時代が訪れたでござる。元老という、かつての流儀の使い手たちが交互に政権を担った「桂園時代」が続いたでござる。しかし、民衆という名の新しい剣士が立ち上がったでござる。「閥族を打破し、憲政を護る」という<span
+                            class="highlight">第一次護憲運動</span>の力は、飛天御剣流の神速にも似たものでござる。その一撃は、旧態然とした桂内閣をわずか53日で打ち破ったのでござった。
+                    </p>
+                </div>
+                <div class="card p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">平民宰相と普通選挙法</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        米騒動という大きな嵐が過ぎ去った後、人斬りではない、流浪人として初めての本格的な政党内閣ができたのでござる。<span
+                            class="highlight">原敬</span>殿は民衆の気持ちを汲み、「平民宰相」として歓迎されたでござる。そして、1925年には<span
+                            class="highlight">普通選挙法</span>が成立し、満25歳以上の男子全員が剣（選挙権）を持つようになったでござる。しかし、同時に思想という心を縛る<span
+                            class="highlight">治安維持法</span>も定められたのは、この世の皮肉でござるな。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 第一次世界大戦と経済の変動 -->
+        <section class="mb-16">
+            <div class="section-title-line">
+                <h2>第一次世界大戦と経済の変動</h2>
+            </div>
+            <div class="grid grid-cols-1 gap-10">
+                <div class="card p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">大戦景気と債権国への転換</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        1914年、世界中が血を流す大戦が始まったでござる。だが、その戦場に直接踏み込まず、日本は商いの道で力をつけたでござる。ヨーロッパの使い手が戦に夢中になっている隙に、綿織物や生糸を輸出して力を蓄えたのでござる。まるで、混乱の中で「九頭龍閃」を放つ隙を見つけたかのように、<span
+                            class="highlight">借金を返す側から、金を貸す側</span>へと転じ、大戦景気に沸いたのでござるよ。
+                    </p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mt-10">
+                    <div class="card p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">戦後恐慌と金融恐慌</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            大戦が終わると、戦場が静まると、ヨーロッパの強敵が戻ってきたでござる。すると、日本の景気は急速に冷え込み、まるで斬られても斬り足りないような<span
+                                class="highlight">戦後恐慌</span>が起こったでござる。さらに、関東大震災という天災が追い打ちをかけ、1927年には<span
+                                class="highlight">金融恐慌</span>という病が世に蔓延し、多くの会社が倒れてしまったでござる。
+                        </p>
+                    </div>
+                    <div class="card p-8">
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">昭和恐慌の到来</h3>
+                        <p class="text-gray-700 leading-relaxed">
+                            1929年、不況を食い止めようと浜口雄幸内閣が<span
+                                class="highlight">金解禁</span>を試みたでござる。しかし、その時、世界的な大恐慌という、志々雄真実にも似た強大な敵が現れたのでござる。円高という刃が輸出を激減させ、日本はついに<span
+                                class="highlight">昭和恐慌</span>という深手を負ったでござる。会社が潰れ、職を失う者が溢れ、農村では作物の値段が暴落して、「娘の身売り」という悲しい現実が、幕末の動乱を思わせるほど辛いものでござった。
+                        </p>
+                    </div>
+                </div>
+        </section>
+
+        <!-- 外交と軍部の台頭 -->
+        <section class="mb-16">
+            <div class="section-title-line">
+                <h2>外交と軍部の台頭</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="card p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">ワシントン体制と協調外交</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        この頃、日本は国際社会と手を取り合おうとしたでござる。<span
+                            class="highlight">幣原喜重郎</span>殿は、まるで逆刃刀（さかばとう）のように、争いを避け、協調という道を選んだのでござる。ソ連との国交回復や中国の関税自主権を認めるなど、戦ではなく、対話で世を治めようとしたのでござるよ。
+                    </p>
+                </div>
+                <div class="card p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">満州権益と統帥権干犯</h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        しかし、軍部という、力のみを信じる剣士たちが現れたでござる。彼らは満州の権益を力で守るべく、軍を派遣。そして、1930年の軍縮会議で、政府が軍の意見を聞かなかったことが<span
+                            class="highlight">「統帥権の干犯」</span>と激しく責められたでござる。これは、逆刃刀を構える政府に対し、真剣を抜いた軍部が「なぜ戦わないのか」と挑発したようなものでござる。この出来事が、後に軍部が国を支配していくきっかけとなったのでござった。
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8 text-center" style="background-color: #3b3a3c;">
+        <div class="container mx-auto px-4">
+            <p class="text-sm opacity-80" style="color: #f7f3e9;">&copy; 2025 流浪の歴史探訪. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
